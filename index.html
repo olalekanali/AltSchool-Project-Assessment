@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch Project</title>
+    <link rel="stylesheet" href="./assets/styles/style.css">
+</head>
+
+<body>
+    <section class="stopwatch">
+        <div class="dark">
+            <button id="theme">Dark Mode</button>
+        </div>
+
+        <div class="main">
+            <button class="reset-btn">RESET</button>
+
+            <div class="display">
+                <span class="hour">00</span>:
+                <span class="minute">00</span>:
+                <span class="second">00</span>:
+                <span class="millisecond">00</span>
+            </div>
+            <div class="buttons">
+                <button class="start-stop-btn">START</button>
+                <button class="lap-btn">LAP</button>
+            </div>
+        </div>
+
+        <div class="lap-times">
+            <h3>Lap Times</h3>
+            <ul class="laps-list"></ul>
+        </div>
+    </section>
+    
+
+    <script src="./assets/scripts/script.js"></script>
+</body>
+</html>
